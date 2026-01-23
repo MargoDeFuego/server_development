@@ -40,7 +40,7 @@ Route::middleware('auth')->group(function () {
         ->name('things.transfer')
         ->middleware('can:things.user');
 
-    Route::resource('places', PlaceController::class);
+  
     /**
      * PLACES: CRUD только админу
      */

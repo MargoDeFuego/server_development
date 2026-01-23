@@ -9,8 +9,8 @@ class PlaceController extends Controller
 {
     public function __construct()
     {
+        // CRUD places только админу
         $this->middleware('can:places.manage');
-        $this->authorizeResource(\App\Models\Place::class, 'place');
     }
 
     public function index()
